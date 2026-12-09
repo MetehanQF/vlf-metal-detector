@@ -1,0 +1,4 @@
+# Proteus backups and workspace state
+*.pdsbak
+*.workspace
+Project Backups/
